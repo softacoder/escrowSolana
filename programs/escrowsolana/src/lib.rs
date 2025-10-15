@@ -2,7 +2,7 @@ use anchor_lang::prelude::*;
 
 declare_id!("AB2QojhHf1sYqwi67sk9QQhDvGhCtWnyutoP8UqQ5U6y");
 
-#[program]
+// #[program]
 pub mod escrowsolana {
     use super::*;
 

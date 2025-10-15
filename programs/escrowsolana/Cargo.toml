@@ -4,6 +4,9 @@ version = "0.1.0"
 description = "Created with Anchor"
 edition = "2021"
 
+# ----------------------------------------------------------------------
+# LIB SETTINGS
+# ----------------------------------------------------------------------
 [lib]
 crate-type = ["cdylib", "lib"]
 name = "escrowsolana"
@@ -19,6 +22,12 @@ no-idl = []
 no-log-ix-name = []
 idl-build = ["anchor-lang/idl-build"]
 
+# Dummy features – only to silence `unexpected cfg` warnings.
+# They do NOT affect runtime behaviour.
+custom-heap = []      # used by solana-program-entrypoint
+custom-panic = []     # used by solana-program-entrypoint
+anchor-debug = []     # used by anchor-derive-accounts
+
 # ----------------------------------------------------------------------
 # DEPENDENCIES – keep every Anchor crate on the SAME MINOR version (0.31)
 # ----------------------------------------------------------------------
@@ -27,5 +36,5 @@ anchor-lang = { version = "0.31.1", features = ["init-if-needed"] }
 anchor-spl  = "0.31.1"
 anchor-client = "0.31.1"
 
-# If you add any other anchor‑* crates (e.g. anchor-token, anchor-merkletree),
+# If you add any other `anchor-*` crates (e.g. anchor-token, anchor-merkletree),
 # make sure they also use "0.31.1".
