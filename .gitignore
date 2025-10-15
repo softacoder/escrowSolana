@@ -1,0 +1,15 @@
+# ── Anchor / Solana ───────────────────────────────────────
+target/                     # Rust build artefacts
+**/target/                  # catches nested targets (e.g., inside escrowsolana)
+node_modules/               # JavaScript dependencies
+*.log                       # log files
+.DS_Store                   # macOS Finder metadata
+.idea/                      # JetBrains IDE settings
+.vscode/                    # VS Code settings (optional)
+dist/                       # if you ever bundle front‑end assets
+coverage/                   # test coverage reports
+*.tgz                       # packaged tarballs
+
+# ── General ───────────────────────────────────────────────
+.env                         # environment files (if any)
+*.pem                        # private keys
