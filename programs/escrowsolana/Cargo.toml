@@ -1,0 +1,31 @@
+[package]
+name = "escrowsolana"
+version = "0.1.0"
+description = "Created with Anchor"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "escrowsolana"
+
+# ----------------------------------------------------------------------
+# FEATURES
+# ----------------------------------------------------------------------
+[features]
+default = []
+cpi = ["no-entrypoint"]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+idl-build = ["anchor-lang/idl-build"]
+
+# ----------------------------------------------------------------------
+# DEPENDENCIES – keep every Anchor crate on the SAME MINOR version (0.31)
+# ----------------------------------------------------------------------
+[dependencies]
+anchor-lang = { version = "0.31.1", features = ["init-if-needed"] }
+anchor-spl  = "0.31.1"
+anchor-client = "0.31.1"
+
+# If you add any other anchor‑* crates (e.g. anchor-token, anchor-merkletree),
+# make sure they also use "0.31.1".
